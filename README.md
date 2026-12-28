@@ -2,9 +2,9 @@
 
 **Which Berlin tech postings mention Python, and what else do those employers ask for?** Explore a dated sample, open the listings behind each chart and compare the results with your own skills.
 
-[**Download the interactive preview**](https://github.com/charithkatamoni-oss/berlin-job-analytics-platform/raw/refs/heads/berlin-tech-pulse/docs/Berlin-Tech-Pulse.html)  ·  [**72-second walkthrough (MP4)**](https://github.com/charithkatamoni-oss/berlin-job-analytics-platform/raw/refs/heads/berlin-tech-pulse/docs/walkthrough.mp4)  ·  [Run with Docker](#run-with-docker)
+[**Download the interactive preview (ZIP)**](https://github.com/charithkatamoni-oss/berlin-job-analytics-platform/raw/refs/heads/berlin-tech-pulse/docs/Berlin-Tech-Pulse.zip)  ·  [**72-second walkthrough (MP4)**](https://github.com/charithkatamoni-oss/berlin-job-analytics-platform/raw/refs/heads/berlin-tech-pulse/docs/walkthrough.mp4)  ·  [Run with Docker](#run-with-docker)
 
-Open the downloaded HTML file in a desktop browser. It includes the data, charts, filters and 3D skyline. The optional live feed runs in the Docker version.
+Unzip the preview and open **Berlin-Tech-Pulse.html** in a desktop browser. It includes the data, charts, filters and 3D skyline. The optional live feed runs in the Docker version.
 
 ![Berlin Tech Pulse dashboard showing 45 postings, 31 employers, 8 remote flags and 4 early-career titles](docs/overview.webp)
 
@@ -84,6 +84,6 @@ python -m unittest discover -s tests -v
 python -m uvicorn api.main:app --host 127.0.0.1 --port 8082
 ```
 
-The test suite covers URL validation, duplicate handling, query parameters, HTTP headers and feed outages. To regenerate the single-file preview after building, run `(cd web && node preview.mjs)`. To rebuild the sample from saved responses, run `python -m api.data --folder /path/to/pages` with `page1.json` through `page20.json`. This replaces the snapshot, so update the example counts and preview if the inputs change.
+The test suite covers URL validation, duplicate handling, query parameters, HTTP headers and feed outages. To regenerate the single-file preview after building, run `(cd web && node preview.mjs)` and then `(cd docs && python -m zipfile -c Berlin-Tech-Pulse.zip Berlin-Tech-Pulse.html)`. To rebuild the sample from saved responses, run `python -m api.data --folder /path/to/pages` with `page1.json` through `page20.json`. This replaces the snapshot, so update the example counts and preview if the inputs change.
 
 Source data comes from [Arbeitnow](https://www.arbeitnow.com/). The skyline is decorative. The interactive scene uses Three.js, and the light and dark illustrations are AI-generated.
