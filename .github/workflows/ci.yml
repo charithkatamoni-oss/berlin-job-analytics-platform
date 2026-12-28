@@ -12,10 +12,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
@@ -23,8 +23,8 @@ jobs:
       - run: docker build -t pulse:test .
       - name: Smoke test container
         run: |
-          docker run --rm -d --name pulse -p 127.0.0.1:8080:8080 pulse:test
-          trap 'docker logs pulse && docker stop pulse' EXIT
-          curl --retry 8 --retry-connrefused --retry-delay 2 -fsS http://127.0.0.1:8080/api/health
+          docker run -d --name pulse -p 127.0.0.1:8080:8080 pulse:test
+          trap 'docker logs pulse; docker rm -f pulse' EXIT
+          curl --retry 25 --retry-all-errors --retry-delay 1 --max-time 4 -fsS http://127.0.0.1:8080/api/health
           curl -fsS http://127.0.0.1:8080/ | grep 'Berlin Tech Pulse'
           curl -fsS http://127.0.0.1:8080/api/jobs?limit=1 | python -c 'import json,sys; assert len(json.load(sys.stdin)["items"])==1'
