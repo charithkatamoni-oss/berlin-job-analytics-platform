@@ -338,6 +338,97 @@ const types = {
   remote: "Remote jobs",
 };
 const brand = "Berlin Tech Pulse";
+// Map common English and German job-track names to the same flags as the cards.
+// Strip the track from mixed queries so "workstudent data" still searches for data.
+const trackTerms = [
+  ["student", /\b(?:(?:work(?:ing)?|werk)[\s-]*student(?:s|en|[:*]?in(?:nen)?)?|student assistants?)\b/gi],
+  ["internship", /\b(?:intern(?:ship)?s?|praktikum|praktika|praktikant(?:en|[:*]?in(?:nen)?)?)\b/gi],
+  ["entry", /\b(?:entry[\s-]*level|berufseinstieg)\b/gi],
+];
+
+function postingText(job) {
+  return [job.title, job.company, job.role, ...job.skills].join(" ").toLowerCase();
+}
+
+// Optimal string alignment distance. An adjacent swap counts as one typo.
+function typoDistance(a, b) {
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  let before;
+  for (let i = 1; i <= a.length; i++) {
+    const row = [i];
+    for (let j = 1; j <= b.length; j++) {
+      row[j] = Math.min(row[j - 1] + 1, prev[j] + 1,
+        prev[j - 1] + Number(a[i - 1] !== b[j - 1]));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1])
+        row[j] = Math.min(row[j], before[j - 2] + 1);
+    }
+    before = prev;
+    prev = row;
+  }
+  return prev[b.length];
+}
+
+function searchPostings(source, input = "") {
+  const direct = source.filter(postingSearch(input));
+  if (direct.length || !source.length || input.trim().length < 4)
+    return { results: direct };
+
+  // Keep suggestions inside this view. Never broaden a filter or add fake jobs.
+  const words = new Set([
+    "working", "student", "students", "workstudent", "werkstudent", "workingstudent",
+    "werkstudentin", "werkstudenten", "intern", "interns", "internship", "internships",
+    "praktikum", "praktika", "praktikant", "praktikantin", "entry", "level", "entrylevel",
+    "berufseinstieg",
+  ]);
+  for (const job of source) {
+    for (const word of postingText(job).match(/[\p{L}\p{N}]+/gu) || [])
+      if (word.length >= 4) words.add(word);
+  }
+  function nearest(term) {
+    if (words.has(term) || term.length < 4 || term.length > 32) return term;
+    const limit = term.length >= 8 ? 2 : 1;
+    let best = Infinity, match = term;
+    for (const word of words) {
+      if (Math.abs(term.length - word.length) > limit) continue;
+      const d = typoDistance(term, word);
+      if (d > limit) continue;
+      // Break ties by the fraction of characters that need editing.
+      const cost = d + d / Math.max(term.length, word.length);
+      if (cost < best) {
+        best = cost;
+        match = word;
+      } else if (cost === best) {
+        match = term; // Avoid guessing between equally close alternatives.
+      }
+    }
+    return match;
+  }
+  const query = input.trim().toLowerCase();
+  const corrected = query.replace(/[\p{L}\p{N}]+/gu, nearest);
+  if (corrected === query) return { results: direct };
+  const results = source.filter(postingSearch(corrected, true));
+  return { results, suggestion: results.length ? corrected : undefined };
+}
+
+function postingSearch(input = "", allowSeparated = false) {
+  const query = input.trim().toLowerCase().replace(/\s+/g, " ");
+  const tracks = [];
+  let rest = query;
+  for (const [key, pattern] of trackTerms) {
+    rest = rest.replace(pattern, () => {
+      tracks.push(key);
+      return " ";
+    });
+  }
+  const terms = rest.split(/\s+/).filter(Boolean);
+  return (job) => {
+    const text = postingText(job);
+    if (text.includes(query)) return true;
+    return (tracks.length > 0 || allowSeparated) && tracks.every((key) => job[key]) &&
+      terms.every((term) => text.includes(term));
+  };
+}
+
 function App() {
   const [night, theme] = useState(read("night", false)),
     [doc, setDoc] = useState(null),
@@ -425,18 +516,15 @@ function App() {
         : live
           ? feed?.items || []
           : items;
-  const results = source.filter(
+  const eligible = source.filter(
     (j) =>
       (!filter.type || filter.type === "all" || j[filter.type]) &&
       (!filter.role || j.role === filter.role) &&
       (!filter.company || filter.company === j.company) &&
       (!filter.skill || j.skills.includes(filter.skill)) &&
-      (!filter.matched || mine.some((s) => j.skills.includes(s))) &&
-      [j.title, j.company, j.role, ...j.skills]
-        .join(" ")
-        .toLowerCase()
-        .includes((filter.q || "").trim().toLowerCase()),
+      (!filter.matched || mine.some((s) => j.skills.includes(s))),
   );
+  const { results, suggestion } = searchPostings(eligible, filter.q);
   if (filter.sort === "company")
     results.sort((a, b) => a.company.localeCompare(b.company));
   const update = (k, v) => {
@@ -704,6 +792,14 @@ function App() {
               </a>
             )}
           </div>
+          {suggestion && (
+            <p role="status" style={{ overflowWrap: "anywhere" }}>
+              Showing results for <strong>“{suggestion}”</strong>.{" "}
+              <button className="accent" onClick={() => update("q", suggestion)}>
+                Use this spelling
+              </button>
+            </p>
+          )}
           {warn && <p role="alert">{warn}</p>}
           {results.slice((page - 1) * 10, page * 10).map((j) => (
             <div key={j.url} className="job">
