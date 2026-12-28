@@ -299,7 +299,6 @@ input::placeholder {
 .compact h1 {
   font-size: 44px;
 }
-.metrics,
 .charts,
 .filtersGrid {
   display: grid;
@@ -892,5 +891,78 @@ p a {
 @media (prefers-reduced-motion: reduce) {
   * {
     transition: none !important;
+  }
+}
+/* Each track stays visible, with its own filter and count. */
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.tile span {
+  line-height: 1.25;
+}
+.tile span > svg {
+  flex: none;
+}
+.tile:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+@media (min-width: 1290px) {
+  .metrics {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .tile {
+    padding: 16px 14px;
+  }
+  .tile span {
+    font-size: 14px;
+    gap: 7px;
+    letter-spacing: -0.3px;
+  }
+  .tile span i {
+    width: 26px;
+    height: 26px;
+    border-radius: 8px;
+  }
+  .tile span i svg {
+    width: 17px;
+  }
+  .tile span > svg {
+    display: none;
+  }
+  .tile strong {
+    font-size: 36px;
+  }
+  .tile .spark {
+    width: 46%;
+  }
+}
+@media (max-width: 770px) {
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .tile span {
+    font-size: clamp(12px, 3.2vw, 14px);
+    gap: 6px;
+    letter-spacing: -0.25px;
+  }
+  .tile span i {
+    width: 22px;
+    height: 22px;
+  }
+  .tile span i svg {
+    width: 15px;
+  }
+  .tile {
+    padding: 12px 10px;
+  }
+}
+@media (max-width: 349px) {
+  .tile span i {
+    display: none;
   }
 }

@@ -28,6 +28,8 @@ import {
   MapPin,
   SlidersHorizontal,
   GraduationCap,
+  BookOpen,
+  Sprout,
 } from "lucide-react";
 import "./theme.css";
 const offline = typeof __OFFLINE__ !== "undefined" && __OFFLINE__;
@@ -135,16 +137,28 @@ function Charts({ items, open }) {
       { sort: "company" },
     ],
     [
-      "Remote flagged",
+      "Remote jobs",
       Wifi,
       (a) => a.filter((j) => j.remote).length,
       { type: "remote" },
     ],
     [
-      "Early career",
+      "Working students",
       GraduationCap,
-      (a) => a.filter(early).length,
-      { type: "early" },
+      (a) => a.filter((j) => j.student).length,
+      { type: "student" },
+    ],
+    [
+      "Internships",
+      BookOpen,
+      (a) => a.filter((j) => j.internship).length,
+      { type: "internship" },
+    ],
+    [
+      "Entry-level jobs",
+      Sprout,
+      (a) => a.filter((j) => j.entry).length,
+      { type: "entry" },
     ],
   ];
   return (
@@ -160,7 +174,7 @@ function Charts({ items, open }) {
               <ArrowUpRight />
             </span>
             <strong>
-              {count(items)}
+              {count(items).toLocaleString("en-US")}
               <Spark numbers={days.map((d) => count(byDay.get(d)))} />
             </strong>
           </button>
@@ -316,14 +330,12 @@ function Berlin() {
     </>
   );
 }
-const early = (j) => j.student || j.internship || j.entry;
 const types = {
   all: "All postings",
-  early: "Early career",
   student: "Working student",
   internship: "Internship",
   entry: "Entry-level",
-  remote: "Remote flagged",
+  remote: "Remote jobs",
 };
 const brand = "Berlin Tech Pulse";
 function App() {
@@ -415,9 +427,7 @@ function App() {
           : items;
   const results = source.filter(
     (j) =>
-      (!filter.type ||
-        filter.type === "all" ||
-        (filter.type === "early" ? early(j) : j[filter.type])) &&
+      (!filter.type || filter.type === "all" || j[filter.type]) &&
       (!filter.role || j.role === filter.role) &&
       (!filter.company || filter.company === j.company) &&
       (!filter.skill || j.skills.includes(filter.skill)) &&
@@ -807,9 +817,10 @@ function App() {
           <h3>Reading the charts</h3>
           <p>
             Lines show daily counts for up to 14 recent dates with postings,
-            each on its own scale. Company counts use distinct names. Early
-            career includes working student, internship and entry-level titles.
-            The remote flag comes from the source.
+            each on its own scale. Company counts use distinct names. Working
+            student, internship and entry-level flags are checked separately
+            using the title. A posting can match more than one card. The remote
+            flag comes from the source.
           </p>
           <p>
             Skill shares use postings with at least one recognised skill. A

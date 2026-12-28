@@ -1,12 +1,18 @@
 # Berlin Tech Pulse
 
+[**Open the live dashboard**](https://berlin-tech-pulse.onrender.com/)
+
 **Which Berlin tech postings mention Python, and what else do those employers ask for?** Explore a dated sample, open the listings behind each chart and compare the results with your own skills.
 
 [**Download the interactive preview (ZIP)**](https://github.com/charithkatamoni-oss/berlin-job-analytics-platform/raw/refs/heads/berlin-tech-pulse/docs/Berlin-Tech-Pulse.zip)  ·  [**72-second walkthrough (MP4)**](https://github.com/charithkatamoni-oss/berlin-job-analytics-platform/raw/refs/heads/berlin-tech-pulse/docs/walkthrough.mp4)  ·  [Run with Docker](#run-with-docker)
 
-Unzip the preview and open **Berlin-Tech-Pulse.html** in a desktop browser. It includes the data, charts, filters and 3D skyline. The optional live feed runs in the Docker version.
+Unzip the preview and open **Berlin-Tech-Pulse.html** in a desktop browser. It includes the data, charts, filters and 3D skyline. Use the hosted dashboard or Docker to see the separate live feed.
 
-![Berlin Tech Pulse dashboard showing 45 postings, 31 employers, 8 remote flags and 4 early-career titles](docs/overview.webp)
+![Berlin Tech Pulse dashboard showing 45 postings, 31 employers, 8 remote jobs, 1 working-student posting, 1 internship and 2 entry-level postings](docs/overview.webp)
+
+## Explore career tracks
+
+Select **Working students**, **Internships** or **Entry-level jobs** to open the corresponding results. Each count is calculated from the selected snapshot. A title can qualify for more than one track.
 
 ## What the sample shows
 
