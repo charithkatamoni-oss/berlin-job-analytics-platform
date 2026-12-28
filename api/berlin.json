@@ -1,0 +1,855 @@
+{
+  "collected": "2026-12-27",
+  "input": 3555,
+  "items": [
+    {
+      "title": "Senior Software Engineer (Storage Virtualization Team)",
+      "company": "Nebius",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-software-engineer-storage-virtualization-team-berlin-14979",
+      "date": "2026-12-27",
+      "role": "Software development",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "c++",
+        "machine learning"
+      ]
+    },
+    {
+      "title": "Senior Site Reliability Engineer — Token Factory (Inference Platform)",
+      "company": "Nebius",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-site-reliability-engineer-token-factory-inference-platform-berlin-440731",
+      "date": "2026-12-27",
+      "role": "Cloud & DevOps",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "kubernetes",
+        "machine learning",
+        "python",
+        "terraform"
+      ]
+    },
+    {
+      "title": "Senior Frontend Engineer - React",
+      "company": "Researchgate",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-145815",
+      "date": "2026-12-27",
+      "role": "Frontend",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "excel",
+        "javascript",
+        "mongodb",
+        "postgresql",
+        "react",
+        "typescript"
+      ]
+    },
+    {
+      "title": "AI & Automation Lead (f/m/x)",
+      "company": "Lemon Markets",
+      "location": "Berlin (Hybrid)",
+      "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/ai-automation-lead-berlin-32766",
+      "date": "2026-12-26",
+      "role": "AI & machine learning",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": []
+    },
+    {
+      "title": "Senior Software Engineer (GOlang, Engine)",
+      "company": "workato",
+      "location": "Berlin; Frankfurt; Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/workato/senior-software-engineer-golang-engine-berlin-frankfurt-munich-319492",
+      "date": "2026-12-25",
+      "role": "Software development",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "aws",
+        "azure",
+        "docker",
+        "gcp",
+        "kafka",
+        "machine learning",
+        "postgresql",
+        "react",
+        "rust",
+        "sql"
+      ]
+    },
+    {
+      "title": "Senior Software Engineer, North Foundation",
+      "company": "Cohere",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/cohere/senior-software-engineer-north-foundation-berlin-345171",
+      "date": "2026-12-25",
+      "role": "Software development",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "kubernetes",
+        "postgresql",
+        "python",
+        "react",
+        "rust",
+        "typescript"
+      ]
+    },
+    {
+      "title": "IT Operations",
+      "company": "Prior Labs",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/prior-labs/it-operations-berlin-35910",
+      "date": "2026-12-24",
+      "role": "IT & systems",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "github",
+        "llm"
+      ]
+    },
+    {
+      "title": "Applied AI Engineer",
+      "company": "Resonance",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/resonance/applied-ai-engineer-berlin-5119",
+      "date": "2026-12-24",
+      "role": "AI & machine learning",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "github",
+        "llm",
+        "python",
+        "sql",
+        "typescript"
+      ]
+    },
+    {
+      "title": "Graduate Applied AI Engineer",
+      "company": "Resonance",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/resonance/graduate-applied-ai-engineer-berlin-74945",
+      "date": "2026-12-24",
+      "role": "AI & machine learning",
+      "student": false,
+      "internship": false,
+      "entry": true,
+      "remote": false,
+      "skills": [
+        "github",
+        "llm",
+        "python",
+        "typescript"
+      ]
+    },
+    {
+      "title": "Senior Applied AI Engineer",
+      "company": "Resonance",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/resonance/senior-applied-ai-engineer-berlin-79583",
+      "date": "2026-12-24",
+      "role": "AI & machine learning",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "github",
+        "llm",
+        "python",
+        "typescript"
+      ]
+    },
+    {
+      "title": "Full Stack / Software Engineer (m/w/d)",
+      "company": "Neotaste",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/neotaste/full-stack-software-engineer-berlin-82401",
+      "date": "2026-12-24",
+      "role": "Full stack",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "ci/cd",
+        "javascript",
+        "postgresql",
+        "react",
+        "typescript"
+      ]
+    },
+    {
+      "title": "Senior Ruby Backend Engineer – Path to Backend Team Lead (m/w/d)",
+      "company": "Hypofriend GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/hypofriend-gmbh/senior-ruby-backend-engineer-path-to-backend-team-lead-berlin-168645",
+      "date": "2026-12-24",
+      "role": "Backend",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "aws",
+        "ci/cd",
+        "docker",
+        "github",
+        "llm",
+        "postgresql",
+        "terraform",
+        "typescript"
+      ]
+    },
+    {
+      "title": "Staff Backend Software Engineer",
+      "company": "Matchmatch",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/matchmatch/staff-backend-software-engineer-berlin-279325",
+      "date": "2026-12-24",
+      "role": "Backend",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "aws",
+        "ci/cd"
+      ]
+    },
+    {
+      "title": "Software Engineer - Database",
+      "company": "Motherduck",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/motherduck/software-engineer-database-berlin-334240",
+      "date": "2026-12-23",
+      "role": "Software development",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "c++",
+        "java",
+        "rust"
+      ]
+    },
+    {
+      "title": "(Senior) Software Engineer – AI (m/f/d) – Remote",
+      "company": "MAIA",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-software-engineer-ai-remote-berlin-3009",
+      "date": "2026-12-23",
+      "role": "Software development",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": true,
+      "skills": [
+        "llm",
+        "python",
+        "rag",
+        "typescript"
+      ]
+    },
+    {
+      "title": "(Senior) AI Engineer (m/f/d) – Remote",
+      "company": "MAIA",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-ai-engineer-remote-berlin-29246",
+      "date": "2026-12-23",
+      "role": "AI & machine learning",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": true,
+      "skills": [
+        "llm",
+        "python",
+        "rag",
+        "typescript"
+      ]
+    },
+    {
+      "title": "(Junior) Software Engineer (m/w/d)",
+      "company": "PflegeHelfer24 GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/pflegehelfer24-gmbh/junior-software-engineer-berlin-465641",
+      "date": "2026-12-23",
+      "role": "Software development",
+      "student": false,
+      "internship": false,
+      "entry": true,
+      "remote": false,
+      "skills": []
+    },
+    {
+      "title": "DevSecOps Engineer",
+      "company": "Würth Cloud Services GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/wurth-cloud-services-gmbh/devsecops-engineer-berlin-390897",
+      "date": "2026-12-23",
+      "role": "Cloud & DevOps",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "aws",
+        "ci/cd",
+        "docker",
+        "git",
+        "github",
+        "kubernetes",
+        "python"
+      ]
+    },
+    {
+      "title": "Lead Software Engineer, Platform (m/f/d)",
+      "company": "RhymeQ Technologies GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/rhymeq-technologies-gmbh/lead-software-engineer-platform-karlsruhe-116800",
+      "date": "2026-12-23",
+      "role": "Software development",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": true,
+      "skills": [
+        "aws",
+        "kubernetes",
+        "python",
+        "typescript"
+      ]
+    },
+    {
+      "title": "Senior Security Engineer (w/m/d)",
+      "company": "Valova",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/valova/senior-security-engineer-berlin-120743",
+      "date": "2026-12-23",
+      "role": "Cybersecurity",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "aws",
+        "typescript"
+      ]
+    },
+    {
+      "title": "Senior Java Entwickler (m/w/d) – Architektur & KI",
+      "company": "ehotel AG",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/ehotel-ag/senior-java-engineer-architektur-ki-berlin-482549",
+      "date": "2026-12-23",
+      "role": "Software development",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "ci/cd",
+        "docker",
+        "java",
+        "linux",
+        "postgresql"
+      ]
+    },
+    {
+      "title": "Analytics Engineer - Product (m/f/d)",
+      "company": "Voize",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/voize/analytics-engineer-product-berlin-109253",
+      "date": "2026-12-22",
+      "role": "Data engineering",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "dbt",
+        "sql"
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer",
+      "company": "sustaind GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-devops-engineer-berlin-487024",
+      "date": "2026-12-22",
+      "role": "Cloud & DevOps",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": true,
+      "skills": [
+        "aws",
+        "ci/cd",
+        "github",
+        "kubernetes",
+        "postgresql",
+        "terraform",
+        "typescript"
+      ]
+    },
+    {
+      "title": "Staff/Senior Software Engineer – Hydris Integrations (d/f/m)",
+      "company": "Project Q",
+      "location": "Berlin-Tegel",
+      "url": "https://www.arbeitnow.com/jobs/companies/project-q/staff-senior-software-engineer-hydris-integrations-berlin-29595",
+      "date": "2026-12-22",
+      "role": "Software development",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        ".net",
+        "c#",
+        "c++",
+        "java",
+        "python",
+        "rust",
+        "typescript"
+      ]
+    },
+    {
+      "title": "Senior Data Engineer - Modern Data Platform & AI (all genders) | Berlin, hybrid or remote",
+      "company": "Aroundhome",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/aroundhome/senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197",
+      "date": "2026-12-22",
+      "role": "Data engineering",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": true,
+      "skills": [
+        "airflow",
+        "aws",
+        "ci/cd",
+        "databricks",
+        "dbt",
+        "git",
+        "kafka",
+        "machine learning",
+        "python",
+        "snowflake",
+        "spark",
+        "sql",
+        "terraform"
+      ]
+    },
+    {
+      "title": "Applied AI Engineer – Agentic AI (m/w/d)",
+      "company": "Collaboration Betters The World GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/applied-ai-engineer-agentic-ai-berlin-168387",
+      "date": "2026-12-22",
+      "role": "AI & machine learning",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "aws",
+        "azure",
+        "llm",
+        "python",
+        "rag"
+      ]
+    },
+    {
+      "title": "Java Developer (m/w/d)",
+      "company": "Collaboration Betters The World GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/java-developer-berlin-98593",
+      "date": "2026-12-22",
+      "role": "Software development",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "aws",
+        "azure",
+        "ci/cd",
+        "docker",
+        "gcp",
+        "java",
+        "kafka",
+        "kubernetes",
+        "mongodb",
+        "nosql",
+        "postgresql",
+        "react",
+        "typescript"
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer (m/w/d)",
+      "company": "Collaboration Betters The World GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/senior-devops-engineer-berlin-58823",
+      "date": "2026-12-22",
+      "role": "Cloud & DevOps",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "aws",
+        "azure",
+        "ci/cd",
+        "gcp",
+        "github",
+        "kubernetes",
+        "python",
+        "terraform"
+      ]
+    },
+    {
+      "title": "Praktikant:in (m/w/d) AI & Automation – Operations",
+      "company": "1KOMMA5˚",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-187434",
+      "date": "2026-12-22",
+      "role": "AI & machine learning",
+      "student": false,
+      "internship": true,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "bigquery",
+        "git",
+        "javascript",
+        "llm",
+        "python",
+        "sql",
+        "typescript"
+      ]
+    },
+    {
+      "title": "Expert (Staff) Data Scientist (f/m/x)",
+      "company": "Auto1Group",
+      "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
+      "url": "https://www.arbeitnow.com/jobs/companies/auto1group/expert-staff-data-scientist-hq-berlin-bergmannstr-214bergmannstr-389906",
+      "date": "2026-12-22",
+      "role": "Data science",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "aws",
+        "azure",
+        "ci/cd",
+        "gcp",
+        "git",
+        "github",
+        "machine learning",
+        "python",
+        "pytorch",
+        "sql"
+      ]
+    },
+    {
+      "title": "Senior Data Engineer (Databricks) (m/w/d)",
+      "company": "Collaboration Betters The World GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/senior-data-engineer-databricks-berlin-365259",
+      "date": "2026-12-22",
+      "role": "Data engineering",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "aws",
+        "azure",
+        "ci/cd",
+        "databricks",
+        "dbt",
+        "gcp",
+        "kafka",
+        "python",
+        "scala",
+        "spark",
+        "sql",
+        "terraform"
+      ]
+    },
+    {
+      "title": "AI Engineer – Generative AI & LLM (m/w/d)",
+      "company": "Collaboration Betters The World GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/ai-engineer-generative-ai-llm-berlin-499354",
+      "date": "2026-12-22",
+      "role": "AI & machine learning",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "aws",
+        "azure",
+        "gcp",
+        "llm",
+        "machine learning",
+        "python",
+        "rag"
+      ]
+    },
+    {
+      "title": "Senior IT Systemadministrator (m/w/d) M365 & Azure",
+      "company": "ANGEHEUERT GmbH Personalberatung",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/senior-it-systemadministrator-m365-azure-berlin-214929",
+      "date": "2026-12-22",
+      "role": "IT & systems",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "azure"
+      ]
+    },
+    {
+      "title": "Senior Softwareentwickler Testautomatisierung (m/w/d)",
+      "company": "SPECTRUM AG",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/spectrum-ag/senior-softwareentwickler-testautomatisierung-berlin-341908",
+      "date": "2026-12-22",
+      "role": "Testing & QA",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "ci/cd",
+        "linux",
+        "python"
+      ]
+    },
+    {
+      "title": "Senior Applied Scientist, Efficient LLM Inference & Model Optimization",
+      "company": "Nebius",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-applied-scientist-efficient-llm-inference-model-optimization-berlin-259918",
+      "date": "2026-12-21",
+      "role": "Data science",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "llm",
+        "machine learning",
+        "python",
+        "pytorch"
+      ]
+    },
+    {
+      "title": "Senior Applied Scientist, Efficient LLM Inference & Model Optimization",
+      "company": "Nebius",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-applied-scientist-efficient-llm-inference-model-optimization-berlin-261479",
+      "date": "2026-12-21",
+      "role": "Data science",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "llm",
+        "machine learning",
+        "python",
+        "pytorch"
+      ]
+    },
+    {
+      "title": "(Senior) Software Engineer - Device Connectivity (Go) (m/f/d)",
+      "company": "1KOMMA5˚",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/senior-software-engineer-device-connectivity-go-berlin-228572",
+      "date": "2026-12-21",
+      "role": "Software development",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "ci/cd",
+        "excel",
+        "gcp"
+      ]
+    },
+    {
+      "title": "Information Security & Compliance Manager (m/w/d)",
+      "company": "Solarize",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/solarize/information-security-compliance-manager-berlin-123178",
+      "date": "2026-12-21",
+      "role": "Cybersecurity",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "gcp"
+      ]
+    },
+    {
+      "title": "Werkstudent:in Data Engineering / Medizininformatik (m/w/d) – 100 % remote",
+      "company": "Firemetrics GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/firemetrics-gmbh/werkstudentin-data-engineering-medizininformatik-100-remote-berlin-92729",
+      "date": "2026-12-21",
+      "role": "Data engineering",
+      "student": true,
+      "internship": false,
+      "entry": false,
+      "remote": true,
+      "skills": [
+        "docker",
+        "kafka",
+        "kubernetes",
+        "llm",
+        "python",
+        "sql"
+      ]
+    },
+    {
+      "title": "Senior Product Engineer, Full-Stack: Backend focus (f/m/d)",
+      "company": "Good Hood GmbH / nebenan.de",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/good-hood-gmbh-nebenande/senior-product-engineer-full-stack-backend-focus-berlin-378719",
+      "date": "2026-12-21",
+      "role": "Full stack",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "aws",
+        "postgresql",
+        "react",
+        "sql",
+        "typescript"
+      ]
+    },
+    {
+      "title": "Senior IT Systems Engineer (Linux)",
+      "company": "noris network AG",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/noris-network-ag/senior-it-systems-engineer-linux-berlin-226179",
+      "date": "2026-12-21",
+      "role": "IT & systems",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": true,
+      "skills": [
+        "docker",
+        "linux",
+        "mongodb",
+        "mysql",
+        "postgresql",
+        "python"
+      ]
+    },
+    {
+      "title": "IT Support",
+      "company": "Projektron GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/projektron-gmbh/it-support-berlin-479977",
+      "date": "2026-12-21",
+      "role": "IT & systems",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "linux",
+        "sql"
+      ]
+    },
+    {
+      "title": "IT Support / Technische Kundenbetreuung",
+      "company": "Projektron GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/projektron-gmbh/it-support-technische-kundenbetreuung-berlin-178221",
+      "date": "2026-12-21",
+      "role": "IT & systems",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "linux",
+        "sql"
+      ]
+    },
+    {
+      "title": "(Senior) Network Engineer (m/w/d)",
+      "company": "noris network AG",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/noris-network-ag/senior-network-engineer-berlin-442141",
+      "date": "2026-12-21",
+      "role": "IT & systems",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": true,
+      "skills": [
+        "git",
+        "linux"
+      ]
+    },
+    {
+      "title": "Cloud Engineering",
+      "company": "Projektron GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/projektron-gmbh/cloud-engineering-berlin-90451",
+      "date": "2026-12-21",
+      "role": "Cloud & DevOps",
+      "student": false,
+      "internship": false,
+      "entry": false,
+      "remote": false,
+      "skills": [
+        "docker",
+        "kubernetes",
+        "linux",
+        "terraform"
+      ]
+    }
+  ]
+}

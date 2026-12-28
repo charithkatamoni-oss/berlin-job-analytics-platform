@@ -1,0 +1,4 @@
+duckdb==2.0.1
+fastapi==0.141.1
+uvicorn==0.52.1
+httpx[socks]==0.28.1

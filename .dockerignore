@@ -1,0 +1,9 @@
+*
+!requirements.txt
+!web/
+!web/**
+!api/
+!api/**
+**/__pycache__
+**/node_modules
+**/.env*
